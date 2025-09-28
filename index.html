@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>ICT 10 DRILL 2</title>
+</head>
+<body class="bg-light">
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">📘 String Showcase: My Basic Info</h1>
+
+        <div class="card shadow-sm p-4">
+            <div class="mb-3">
+                <label for="name" class="form-label fw-bold">Name:</label>
+                <input type="text" id="name" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label for="age" class="form-label fw-bold">Age:</label>
+                <input type="number" id="age" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label for="school" class="form-label fw-bold">School:</label>
+                <input type="text" id="school" class="form-control">
+            </div>
+
+            <button py-click="generate" class="btn btn-primary w-100">Generate Message</button>
+        </div>
+
+        <div id="output" class="card mt-4 p-4 bg-white shadow-sm" style="white-space: pre-line;"></div>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
